@@ -3,7 +3,7 @@
 
 package:
   name: r-misctools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 961dd2fb2ad7aeb17082e1ced36776a5574f8a068564cb633127c78347fefd3d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
